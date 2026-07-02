@@ -1,0 +1,30 @@
+hosts:
+  - name: Google DNS
+    host: 8.8.8.8
+    ping: true
+    ports: []
+
+  - name: Cloudflare
+    host: 1.1.1.1
+    ping: true
+    ports: []
+
+  - name: Google
+    host: google.com
+    ping: true
+    ports: [80]
+
+  - name: Local
+    host: 127.0.0.1
+    ping: true
+    ports: [80, 443, 24659, 8080]
+
+  - name: Phone 
+    host: 192.168.11.100
+    ping: true
+    ports: [80, 443, 24659, 8080]
+
+  - name: Notre Routeur
+    host: 192.168.11.1
+    ping: true
+    ports: [80, 443]
